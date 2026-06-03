@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Website With Music</title>
+<style>
+body{font-family:Arial,sans-serif;background:linear-gradient(135deg,#ff758c,#ff7eb3);display:flex;justify-content:center;align-items:center;height:100vh;color:white;text-align:center}
+.box{background:rgba(255,255,255,.15);padding:40px;border-radius:20px;backdrop-filter:blur(10px);max-width:700px}
+button{padding:12px 24px;border:none;border-radius:30px;cursor:pointer}
+</style>
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+    <!-- Replace buddy-song.mp3 with your song file -->
+    <source src="buddy-song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="box">
+<h1>🎂 Happy Birthday Bhai 🎂</h1>
+<p>This version includes background music support.</p>
+<button onclick="startExperience()">🎵 Start Experience</button>
+</div>
+
+<script>
+function startExperience(){
+    const music = document.getElementById('bgMusic');
+    music.play().catch(()=>{});
+    alert('Music started! Replace buddy-song.mp3 with Tera Yaar Hoon Main, Yaaron, or your chosen MP3.');
+}
+</script>
+
+</body>
+</html>
